@@ -1,29 +1,27 @@
 # Hi, I'm Erge 👋
 
-> Go Developer · AI Agent Engineer  
-> Building reliable AI applications that turn natural-language requests into safe, executable business workflows.
+> **Go Developer · AI Agent Engineer** · Remote (`UTC+8`)  
+> Building reliable backend services, AI agent workflows, and privacy-first browser tools. Open to overseas remote opportunities.
 
-I’m currently building **OpenBook**, a WeCom-based appointment assistant for hair salons.
-
-- 🤖 Focused on **Go, CloudWeGo Eino, Agent orchestration and tool safety**
-- 🧠 Exploring **RAG workflows, memory refresh, and offline Agent evaluation**
-- 🧩 Building deterministic business tools for booking, rescheduling, cancellation, and human handoff
-- 📊 Care about observability, regression tests, and reliable production behavior
-- 🌱 Contributing ideas and discussions to the CloudWeGo Eino community
+- 🛠️ Focused on **Go, AI Agent orchestration, tool-calling & safety**
+- 🧠 Exploring **RAG workflows, offline evaluation, observability & CI quality gates**
+- 🔒 Passionate about **browser-local AI (WebAssembly)** and zero-upload privacy UX
+- 🌍 Experienced with **async-first remote collaboration** (APAC / EU / US timezone overlap)
 
 ## Featured Project
 
-### [OpenBook](https://github.com/yuterigele/openbook)
+### [🦐 ShrimpCheck](https://github.com/yuterigele/shrimp-check) — [Live Demo](https://yuterigele.github.io/shrimp-check/)
 
-An AI-native appointment scheduling engine built with Go and CloudWeGo Eino.
+A 100% browser-local desk-posture detector that scores your posture and generates shareable diagnostic cards — without a single photo leaving your device.
 
-`Go` · `Eino` · `WeCom` · `MySQL` · `Redis` · `Docker`
+`HTML5` · `Canvas 2D` · `MediaPipe Pose (WASM)` · `3D Oblique Correction` · `Zero-Build`
 
-- Converts conversational requests into validated appointment operations
-- Supports availability checks, booking, rescheduling, cancellation, and human handoff
-- Includes versioned offline intent evaluation and CI quality gates
+- **Zero-upload privacy:** Runs MediaPipe Pose Landmarker locally in-browser via WebAssembly with configurable privacy masks (`Skeleton Only`, `Heavy Blur`, `Original`).
+- **3D oblique-angle correction:** Estimates camera yaw from 3D world landmarks to correct diagonal webcam/snapshot perspective distortion.
+- **Interactive & mobile-first:** Live-curling vector shrimp mascot driven by score, desk-occlusion upper-body fallback, draggable joints with haptic feedback, and native `<img>` receipt/cyber card export.
+- **Global-ready:** Full 5-language support (`en`, `zh`, `ja`, `ko`, `es`) in a single zero-build `index.html`.
 
 ## Connect
 
-- 📫 Email: terigele.ai@foxmail.com
-- 🔗 Project: https://github.com/yuterigele/openbook
+- 📫 Email: [yuterigele19930405@gmail.com](mailto:yuterigele19930405@gmail.com)
+- 🌐 Live Demo: https://yuterigele.github.io/shrimp-check/
